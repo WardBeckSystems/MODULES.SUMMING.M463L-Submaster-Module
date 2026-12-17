@@ -16,6 +16,8 @@ Ward-Beck Systems M463L, 1974|7. Wiki page: [M463L on WBSps.ca](https://wardbeck
 
 **On the WBSps forum (2006|39 - 2014|47):** [1 topic](FORUM.md): what owners and technicians said about it.
 
+**Rumblings from the factory:** [13 answers](RUMBLINGS.md) from the Beck family: how it was made, bought and looked after.
+
 ## Specifications
 
 From the technical data sheet: [1974 - M463L - P003 - 1-1.jpg](MANUALS/1974%20-%20M463L%20-%20P003%20-%201-1.jpg) page 1 (read by OCR; check against the page). As data: [`Specifications.json`](Specifications.json).
